@@ -1,4 +1,4 @@
-<console.log("Main branch update");
+console.log("Main branch update");
 
 function greetUser(name) {
   return `Hello ${name}`;
